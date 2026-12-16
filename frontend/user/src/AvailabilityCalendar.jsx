@@ -24,16 +24,18 @@ export default function AvailabilityCalendar({
   returnDate,
   onChange,
 }) {
-  const today = formatDate(new Date());
+  const [todayDate] = useState(() => new Date());
 
-  const [visibleMonth, setVisibleMonth] = useState(
-    monthStart(new Date())
-  );
+const today = formatDate(todayDate);
+
+const [visibleMonth, setVisibleMonth] = useState(
+  () => monthStart(todayDate)
+);
   const [unavailableDates, setUnavailableDates] = useState([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
 
-  const monthKey = formatDate(visibleMonth);
+  
 
   useEffect(() => {
     let cancelled = false;
@@ -68,7 +70,7 @@ export default function AvailabilityCalendar({
     return () => {
       cancelled = true;
     };
-  }, [carId, monthKey]);
+  }, [carId, visibleMonth]);
 
   const unavailableSet = useMemo(
     () => new Set(unavailableDates),
@@ -157,7 +159,7 @@ export default function AvailabilityCalendar({
             type="button"
             onClick={() => setVisibleMonth(addMonths(visibleMonth, -1))}
             disabled={
-              monthStart(visibleMonth) <= monthStart(new Date())
+              monthStart(visibleMonth) <= monthStart(todayDate)
             }
             aria-label="Previous month"
           >

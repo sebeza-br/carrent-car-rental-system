@@ -24,7 +24,7 @@ export default function App() {
   const [customerBookings, setCustomerBookings] = useState([]);
   const [historyLoading, setHistoryLoading] = useState(false);
 
-  const today = new Date().toISOString().split('T')[0];
+ 
 
   const [search, setSearch] = useState('');
   const [category, setCategory] = useState('All');

@@ -700,7 +700,7 @@ input:focus, select:focus, textarea:focus { outline-color: var(--brand-sage-dark
   background:
     linear-gradient(90deg, rgba(18,39,29,.97) 0%, rgba(22,48,36,.88) 39%, rgba(22,48,36,.23) 100%),
     linear-gradient(0deg, rgba(12,29,21,.32), transparent 45%),
-    url('/images/hero.jpg') center 54%/cover;
+    url('/images/hero.png') center 54%/cover;
 }
 .hero-content { max-width: 660px; position: relative; z-index: 1; }
 .hero .eyebrow { color: #c4d7c6; }
@@ -1129,7 +1129,7 @@ input:focus, select:focus, textarea:focus { outline-color: var(--brand-sage-dark
 .app { width: 100%; min-width: 0; overflow-x: clip; }
 main { width: 100%; min-width: 0; }
 .about-info-page { width: 100%; max-width: none; margin: 0; padding: 0 0 90px; overflow: hidden; background: linear-gradient(180deg, #f1f3eb 0%, #fbfcf8 42%, #f2f4ed 100%); }
-.about-hero { position: relative; width: 100%; max-width: none; min-height: 420px; margin: 0 0 64px; padding: 82px 24px 68px; display:flex; flex-direction:column; align-items:center; justify-content:center; overflow:hidden; isolation:isolate; text-align:center; background: linear-gradient(90deg, rgba(19,43,32,.92), rgba(25,52,39,.68)), url('/images/car1.jpg') center 48%/cover no-repeat; }
+.about-hero { position: relative; width: 100%; max-width: none; min-height: 420px; margin: 0 0 64px; padding: 82px 24px 68px; display:flex; flex-direction:column; align-items:center; justify-content:center; overflow:hidden; isolation:isolate; text-align:center; background: linear-gradient(90deg, rgba(19,43,32,.92), rgba(25,52,39,.68)), url('/images/hero.png') center 48%/cover no-repeat; }
 .about-hero::after { content:""; position:absolute; z-index:-1; width:520px; height:520px; right:-90px; bottom:-380px; border:1px solid rgba(221,235,220,.24); border-radius:50%; box-shadow:0 0 0 48px rgba(221,235,220,.05),0 0 0 96px rgba(221,235,220,.04); }
 .about-hero .eyebrow { color:#c4d8c8 !important; }
 .about-hero h1 { color:#fff; max-width:850px; }
