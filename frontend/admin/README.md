@@ -1,29 +1,120 @@
-# CarRent React Admin Dashboard (starter)
+# CarRent – Admin Dashboard
 
-This is a separate React/Vite starter for the CarRent admin dashboard. It reads the same browser `localStorage` keys as the existing HTML project:
+## 1. Project Overview
 
-- `carRentCurrentUser`
-- `carRentUsers`
-- `carRentBookings`
-- `carRentCars`
+The CarRent Admin Dashboard is the administrative frontend of the Car Rental Management System. It provides an interface for administrators to monitor and manage car rental operations.
 
-The dashboard includes statistics, car cards, add/edit/delete car actions, availability toggles, customer table, booking search and payment-status filtering.
+The dashboard is developed using React and Vite.
 
-## Run on macOS with VS Code
+## 2. Technologies Used
 
-1. Install Node.js (LTS) from https://nodejs.org if it is not installed.
-2. Open this `carrent-react-admin` folder in VS Code.
-3. Open Terminal → New Terminal.
-4. Run `npm install` and wait for it to finish.
-5. Run `npm run dev` and open the local URL Vite prints (usually `http://localhost:5173`).
+- React
+- React DOM
+- Vite
+- JavaScript
+- CSS
 
-## Connect it to your current project
+## 3. Main Dashboard Features
 
-1. Keep your current working CarRent folder as a backup. This React starter is separate and does not overwrite it.
-2. Copy your existing `images` folder into `public/images` (so `public/images/car1.jpg`, `car2.jpg`, etc. exist).
-3. Copy your current `admin-login.html` into `public/admin-login.html` if you want the login redirect to use that page. Your existing admin login must set `carRentCurrentUser` in localStorage with `role: "admin"`.
-4. Open the React dashboard in the same browser/profile where you have already logged into the existing site. `localStorage` is shared only when the origin (protocol, host and port) is the same. A Vite URL such as port 5173 is a different origin from Live Server, so it will NOT automatically see the old site's saved data. For a quick preview, log in through the React app's matching admin-login page and seed its data there; for real shared data, the app needs a backend/database.
+The administrative application provides interfaces for managing and monitoring the car rental business, including:
 
-## Important limitations
+- Overview dashboard with business statistics.
+- Fleet and vehicle management.
+- Customer management.
+- Rental and booking management.
+- Payment information.
+- Vehicle availability monitoring.
+- Administrative login interface.
 
-This is a front-end prototype. `localStorage` data is specific to the browser and origin, and client-side role checks are not secure authentication. Do not use it to protect real customer data or process real payments without a backend and server-side authorization.
+## 4. Project Structure
+
+```text
+admin/
+├── public/
+│   ├── images/
+│   ├── admin-login.html
+│   └── carrent-data.json
+├── src/
+│   ├── App.jsx
+│   ├── api.js
+│   ├── main.jsx
+│   └── style.css
+├── index.html
+├── package.json
+├── package-lock.json
+└── vite.config.js
+```
+
+## 5. Installation Requirements
+
+- Node.js
+- npm
+
+## 6. Installation Instructions
+
+Navigate to the main project directory:
+
+```bash
+cd ~/Downloads/CarRent
+```
+
+Navigate to the admin application:
+
+```bash
+cd frontend/admin
+```
+
+Install the dependencies:
+
+```bash
+npm install
+```
+
+## 7. Running the Admin Dashboard
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the dashboard in your browser:
+
+http://localhost:5174
+
+The Vite configuration uses port 5174 and strict port selection.
+
+## 8. Production Build
+
+Create a production build:
+
+```bash
+npm run build
+```
+
+Preview the production build:
+
+```bash
+npm run preview
+```
+
+## 9. System Integration
+
+The admin dashboard is part of the CarRent full-stack system.
+
+The complete system consists of:
+
+- Customer frontend developed with React.
+- Admin frontend developed with React.
+- Backend developed with Java Spring Boot.
+- PostgreSQL database.
+
+The admin frontend uses API-related functionality to communicate with backend services.
+
+## 10. Project Information
+
+- **Project:** CarRent – Car Rental Management System
+- **Student:** Sebeza Mutware Brian
+- **Student ID:** 24753
+- **Institution:** Adventist University of Central Africa (AUCA)
+- **Course:** Web Technology
