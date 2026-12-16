@@ -7,7 +7,13 @@
 **Project:** CarRent – Car Rental Management System
 
 ---
+## Project Report
 
+The complete CarRent project report is available here:
+
+[View CarRent Final Project Report (PDF)](documentation/CarRent_Final_Project_Report.pdf)
+
+---
 ## 1. Project Overview
 
 CarRent is a full-stack web-based Car Rental Management System designed to simplify and organize vehicle rental operations.
