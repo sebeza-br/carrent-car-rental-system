@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+
+# Node.js
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+build/
+coverage/
+
+# Java / Maven
+**/target/
+*.class
+*.jar
+*.war
+
+# Secrets
+.env
+.env.*
+!.env.example
+**/application-local.properties
+**/application-secrets.properties
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log

@@ -1,0 +1,68 @@
+{
+  "users": [
+    {
+      "id": "USER-241776",
+      "name": "iradukunda christian",
+      "email": "irachris@gmail.com",
+      "password": "123456",
+      "role": "customer"
+    }
+  ],
+  "bookings": [
+    {
+      "reference": "CR-571768",
+      "fullName": "iradukunda christian",
+      "email": "irachris@gmail.com",
+      "phone": "0781630387",
+      "pickupLocation": "kabeza",
+      "pickupDate": "2026-10-14",
+      "returnDate": "2026-10-15",
+      "selectedCar": "Toyota Corolla",
+      "carId": "corolla",
+      "dailyRate": 40,
+      "rentalDays": 1,
+      "totalPrice": 40,
+      "userEmail": "irachris@gmail.com",
+      "userName": "iradukunda christian",
+      "paymentStatus": "Paid"
+    }
+  ],
+  "cars": [
+    {
+      "id": "corolla",
+      "name": "Toyota Corolla",
+      "image": "images/car1.jpg",
+      "category": "Economy",
+      "price": 40,
+      "transmission": "Automatic",
+      "seats": "5 Seats",
+      "fuel": "Petrol",
+      "description": "Reliable, comfortable and fuel-efficient. The Toyota Corolla is a great choice for city driving and long journeys.",
+      "available": true
+    },
+    {
+      "id": "bmw",
+      "name": "BMW 3 Series",
+      "image": "images/car2.jpg",
+      "category": "Luxury",
+      "price": 60,
+      "transmission": "Automatic",
+      "seats": "5 Seats",
+      "fuel": "Petrol",
+      "description": "A stylish and comfortable car with excellent performance. The BMW 3 Series is perfect for both city driving and longer journeys.",
+      "available": true
+    },
+    {
+      "id": "rav4",
+      "name": "Toyota RAV4",
+      "image": "images/car3.jpg",
+      "category": "SUV",
+      "price": 55,
+      "transmission": "Automatic",
+      "seats": "5 Seats",
+      "fuel": "Petrol",
+      "description": "A spacious and reliable SUV that provides comfort and versatility for city driving and family trips.",
+      "available": true
+    }
+  ]
+}
